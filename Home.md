@@ -50,15 +50,28 @@ A tool to showcase your a chat-history in a graphical representation.
 - scikit-learn & Tensorflow
 --> 
 </p>
-
+<!-- ----------------------------------------- Section-2: Extra Features ----------------------------------------- -->
+<p align="justify">
+<h2 align="center">Use Case</h2>
+<ul>
+<li>
+User can figure out how feasible the idea is. 
+<!-- ⇒ after performing sentiment analysis an AI can predict the likeliness of that idea coming to future based on the conversation and how long it continued (or other interesting parameters) -->
+</li>
+<li>A custom feature for all the users: Based upon your schedule/interests, AI can recommend idea</li>
+<li>Check a user's availability which can be found using google-calendar APIs; on the day of that event planning.</li>
+<li>Based on individual skill level directly associate a bug or an issue token to a contributor on GitHub(using GitHub-APIs or create a JIRA token).</li>
+</ul>
+</p>
 <!-- ----------------------------------------- Section-2: FAQ ----------------------------------------- -->
 <p>
 <h2 align="center">FAQs</h2>
 
 1. Why not store the messages of the user in Neo4j <br>
 --> because we don't know exactly which user is replying to which message and assessment of any message in real-time will be time consuming and computationally heavy task; besides we need to find out the relation between topics discussed rather than being updated by the latest topic which is being discussed.
-
+<!--
 NOTES FOR THE TEAM:-
 * https://stackoverflow.com/questions/15114997/using-mongodb-and-neo4j-together
 * https://stackoverflow.com/questions/22038838/what-are-collections-in-cypher-neo4j
+-->
 </p>
