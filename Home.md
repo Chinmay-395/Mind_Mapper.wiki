@@ -18,42 +18,47 @@ Thus, graphing out a plan can help but to do the same for 100s of unread message
 
 <p align="center"><i><b>Basic Problems Require Overly Engineered Solution</i></b></p> 
 <!-- ----------------------------------------- Section-2: Solution ----------------------------------------- -->
-<h1 align="center"> 🌟Mind Mapper </h1>
+<h1 align="center"> 🌟Mind Mapper🌟 </h1>
 <p align="center">
 An extension where you get all the major topics discussed and individual user's sentiment on that topic in a mind-map visualization.<br>
-<span class="text-purple" style="font-family:Papyrus; font-size:4em;">Convert your unread chats to a simple and easily visualizable graph so that you don’t have to miss out on a plan.</span><br>
-A tool to showcase your a chat-history in a graphical representation.<br>
+Convert your unread chats to a simple and easily visualizable graph so that you don’t have to miss out on a plan.</span><br>
+A tool to showcase your a chat-history in a graphical representation.
 </p>
 <!-- ----------------------------------------- Section-2: Technical Explanation ----------------------------------------- -->
 <h2 align="center">Propose System</h2>
 <span align="center">
 <img width="100%" height="600" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/proposed_system.gif" alt="gif-animation">
 </span>
+
+
 <h2 align="center">System Design</h2>
 <span align="center">
-  <img width="100%" height="700" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/system_design_new.png">
+  <img width="100%" height="700" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/system_design_new.PNG">
 </span>
+
+<h2 align="center">Tools Used</h2>
+
+- MERN 👉 To simulate a slack-app extension we created a chat-app (MongoDB: to store chat messages of a particular group)
+- Socket-IO
+- React-graph, react-graph-vis, react-digraph and React-flow-render 
+- Neo4j 👉 Storing topics as nodes and sentiment as relational edge 
+- GraphQL + Apollo 👉 API querying from neo4j
+- Symbl.ai API for NLP
+- AWS + Heroku
+<!-- 
+- IBM Watson 
+- scikit-learn & Tensorflow
+--> 
 </p>
 
-<div class="color-text-primary mb-2">
-  This text is purple, <a href="#" class="text-inherit">including the link</a>
-</div>
+<!-- ----------------------------------------- Section-2: FAQ ----------------------------------------- -->
+<p>
+<h2 align="center">FAQs</h2>
 
-# Tools used
-
-1. MERN + GraphQL
-2. Socket-IO
-3. React-graph, react-graph-vis, react-digraph and React-flow-render
-4. Neo4j for graph database
-5. Symbl.ai
-6. scikit-learn & Tensorflow
-7. IBM + AWS + Heroku
-
-
-
-
-
-Why not store the messages of the user in Neo4j --> because we don't know exactly which user is replying to which and assessment of the message in real-time will be time consuming; besides we need to find out the relation between topics discussed rather than being updated with the latest message.
+1. Why not store the messages of the user in Neo4j 
+--> because we don't know exactly which user is replying to which message and assessment of any message in real-time will be time consuming and computationally heavy task; besides we need to find out the relation between topics discussed rather than being updated by the latest topic which is being discussed.
 
 NOTES FOR THE TEAM:-
 * https://stackoverflow.com/questions/15114997/using-mongodb-and-neo4j-together
+* https://stackoverflow.com/questions/22038838/what-are-collections-in-cypher-neo4j
+</p>
