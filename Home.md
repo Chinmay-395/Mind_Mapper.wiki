@@ -18,18 +18,20 @@ Thus, graphing out a plan can help but to do the same for 100s of unread message
 
 <p align="center"><i><b>Basic Problems Require Overly Engineered Solution</i></b></p> 
 <!-- ----------------------------------------- Section-2: Solution ----------------------------------------- -->
-<h1 align="center"> Mind Mapper </h1>
+<h1 align="center"> 🌟Mind Mapper </h1>
 <p align="center">
 An extension where you get all the major topics discussed and individual user's sentiment on that topic in a mind-map visualization.<br>
 <span class="text-purple" style="font-family:Papyrus; font-size:4em;">Convert your unread chats to a simple and easily visualizable graph so that you don’t have to miss out on a plan.</span><br>
 A tool to showcase your a chat-history in a graphical representation.<br>
 </p>
-<!-- ----------------------------------------- Section-2: Technical Explaination ----------------------------------------- -->
+<!-- ----------------------------------------- Section-2: Technical Explanation ----------------------------------------- -->
 <h2 align="center">Propose System</h2>
-<img src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/system_design.png" alt="gif-animation">gif</img>
+<span align="center">
+<img width="100%" height="600" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/proposed_system.gif" alt="gif-animation">
+</span>
 <h2 align="center">System Design</h2>
 <span align="center">
-  <img width="800" height="400" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/system_design.png">
+  <img width="100%" height="700" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/system_design_new.png">
 </span>
 </p>
 
