@@ -24,7 +24,7 @@ An extension where you get all the major topics discussed and individual user's 
 Convert your unread chats to a simple and easily visualizable graph so that you don’t have to miss out on a plan.</span><br>
 A tool to showcase your a chat-history in a graphical representation.
 </p>
-<!-- ----------------------------------------- Section-2: Technical Explanation ----------------------------------------- -->
+<!-- ----------------------------------------- Section-3: Technical Explanation ----------------------------------------- -->
 <h2 align="center">Propose System</h2>
 <span align="center">
 <img width="100%" height="600" src="https://github.com/Chinmay-395/Mind_Mapper/blob/main/github_meta_data/proposed_system.gif" alt="gif-animation">
@@ -50,7 +50,7 @@ A tool to showcase your a chat-history in a graphical representation.
 - scikit-learn & Tensorflow
 --> 
 </p>
-<!-- ----------------------------------------- Section-2: Extra Features ----------------------------------------- -->
+<!-- ----------------------------------------- Section-4: Extra Features ----------------------------------------- -->
 <p align="justify">
 <h2 align="center">Use Case</h2>
 <ul>
