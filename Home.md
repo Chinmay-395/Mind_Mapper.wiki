@@ -55,7 +55,7 @@ A tool to showcase your a chat-history in a graphical representation.
 <p>
 <h2 align="center">FAQs</h2>
 
-1. Why not store the messages of the user in Neo4j 
+1. Why not store the messages of the user in Neo4j <br>
 --> because we don't know exactly which user is replying to which message and assessment of any message in real-time will be time consuming and computationally heavy task; besides we need to find out the relation between topics discussed rather than being updated by the latest topic which is being discussed.
 
 NOTES FOR THE TEAM:-
